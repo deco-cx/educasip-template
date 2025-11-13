@@ -1,0 +1,5 @@
+{
+  "name": "conquistas",
+  "createSql": "CREATE TABLE conquistas (id TEXT PRIMARY KEY, nome TEXT NOT NULL, descricao TEXT, icone TEXT, categoria TEXT, condicao TEXT, pontosRecompensa INTEGER, rara INTEGER DEFAULT 0)",
+  "indexes": []
+}

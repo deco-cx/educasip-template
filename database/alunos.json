@@ -1,0 +1,5 @@
+{
+  "name": "alunos",
+  "createSql": "CREATE TABLE alunos (id TEXT PRIMARY KEY, nome TEXT NOT NULL, email TEXT UNIQUE NOT NULL, senha TEXT NOT NULL, avatar TEXT, dataCadastro TEXT, nivel INTEGER DEFAULT 1, pontosTotal INTEGER DEFAULT 0, xpAtual INTEGER DEFAULT 0, xpProximoNivel INTEGER DEFAULT 100, sequenciaDias INTEGER DEFAULT 0, ultimoAcesso TEXT)",
+  "indexes": []
+}

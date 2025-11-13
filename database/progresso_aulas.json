@@ -1,0 +1,5 @@
+{
+  "name": "progresso_aulas",
+  "createSql": "CREATE TABLE progresso_aulas (id INTEGER PRIMARY KEY AUTOINCREMENT, alunoId TEXT, aulaId TEXT, status TEXT, pontuacao INTEGER DEFAULT 0, dataInicio TEXT, dataConclusao TEXT, tentativas INTEGER DEFAULT 0, tempoGasto INTEGER, FOREIGN KEY(alunoId) REFERENCES alunos(id))",
+  "indexes": []
+}

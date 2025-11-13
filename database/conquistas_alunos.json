@@ -1,0 +1,5 @@
+{
+  "name": "conquistas_alunos",
+  "createSql": "CREATE TABLE conquistas_alunos (id INTEGER PRIMARY KEY AUTOINCREMENT, alunoId TEXT, conquistaId TEXT, dataConquista TEXT, visualizada INTEGER DEFAULT 0, FOREIGN KEY(alunoId) REFERENCES alunos(id), FOREIGN KEY(conquistaId) REFERENCES conquistas(id))",
+  "indexes": []
+}

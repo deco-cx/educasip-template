@@ -1,0 +1,16 @@
+{
+  "name": "✅ Tarefa 1 - Meu Primeiro Documento",
+  "description": "Aprenda a criar e salvar seu primeiro documento no sistema",
+  "content": "# ✅ Tarefa 1: Criar Meu Primeiro Documento\n\n## 🎯 O que você vai aprender:\n- Navegar no menu\n- Criar um documento novo\n- Escrever conteúdo\n- Salvar suas mudanças\n\n## ⏱️ Tempo estimado: 10 minutos\n\n---\n\n## 📝 Passo a Passo:\n\n### **Passo 1: Encontrar o menu de Documentos**\n1. Olhe para o lado esquerdo da tela\n2. Procure o ícone 📄 **\"Documents\"**\n3. Clique nele\n\n💡 **Dica:** Se não encontrar, peça ajuda ao Professor Virtual!\n\n---\n\n### **Passo 2: Criar novo documento**\n1. Procure o botão **\"+ Novo\"** ou **\"New Document\"**\n2. Ele geralmente fica no canto superior direito\n3. Clique nele\n4. Uma tela nova vai aparecer!\n\n---\n\n### **Passo 3: Dar um nome ao documento**\n1. No campo **\"Name\"** (nome), digite:\n   ```\n   Perfil do Candidato [Seu Nome]\n   ```\n   \n2. Exemplo: **\"Perfil do Candidato João Silva\"**\n\n💡 **Dica:** Use um nome que você entenda depois!\n\n---\n\n### **Passo 4: Adicionar descrição (opcional)**\n1. No campo **\"Description\"**, você pode escrever:\n   ```\n   Informações principais sobre minha candidatura\n   ```\n\n---\n\n### **Passo 5: Escrever o conteúdo**\nNo campo grande de texto, escreva:\n\n```\n## Sobre Mim\n\nNome: [Seu nome completo]\nPartido: [Seu partido]\nCargo: [Vereador/Prefeito/etc]\nCidade: [Sua cidade]\n\n## Minha História\n\n[Conte um pouco sobre você - 2 ou 3 linhas]\n\n## Minhas Principais Propostas\n\n1. [Primeira proposta]\n2. [Segunda proposta]\n3. [Terceira proposta]\n```\n\n💡 **Dica:** Substitua o que está entre [colchetes] por suas informações!\n\n---\n\n### **Passo 6: Salvar o documento**\n1. Procure o botão **\"Save\"** ou **\"Salvar\"**\n2. Geralmente fica no topo ou embaixo da página\n3. Clique nele\n4. Aguarde a mensagem **\"✅ Documento salvo com sucesso!\"**\n\n---\n\n## 🎉 Parabéns!\n\nVocê acabou de criar seu primeiro documento!\n\n### ✅ O que você aprendeu:\n- ✓ Navegar no menu\n- ✓ Criar documento\n- ✓ Escrever conteúdo\n- ✓ Salvar\n\n---\n\n## ❓ Teve alguma dúvida?\n\nConverse com o **🤖 Professor Virtual**!\n\nPergunte coisas como:\n- \"Como salvo o documento?\"\n- \"Onde fica o botão de criar?\"\n- \"Posso editar depois?\"\n\n---\n\n## ➡️ Próxima Tarefa:\n\n**Tarefa 2: Conversar com um Agent**\n\nAgora que você já sabe criar documentos, vamos aprender a usar a Inteligência Artificial para te ajudar!\n\n---\n\n## 📚 Recursos Úteis:\n\n- 🤖 **Professor Virtual** - Tire dúvidas a qualquer momento\n- 📖 **Central do Aluno** - Veja seu progresso\n- 🎓 **Escola de Campanha** - Todas as tarefas em um só lugar",
+  "tags": [
+    "onboarding",
+    "iniciante",
+    "documento",
+    "tarefa-1"
+  ],
+  "id": "--Tarefa-1---Meu-Primeiro-Documento",
+  "created_at": "2025-11-13T00:36:34.008Z",
+  "updated_at": "2025-11-13T00:36:34.008Z",
+  "created_by": "9efa6f55-599c-4cf0-af3c-b6bc67c3ccba",
+  "updated_by": "9efa6f55-599c-4cf0-af3c-b6bc67c3ccba"
+}

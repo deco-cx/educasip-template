@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0",
+  "project": {
+    "slug": "educasip",
+    "title": "EducaSIP"
+  },
+  "author": {
+    "orgSlug": "santana-inteligncia-poltica"
+  },
+  "resources": {
+    "tools": [],
+    "views": [
+      "/views/---Onboarding-Aluno.json",
+      "/views/---Central-do-Aluno.json",
+      "/views/---Dashboard-Gamifica--o.json",
+      "/views/---Lab-de-Pr-tica---Casa-de-Campanha.json",
+      "/views/---Tarefa-1--Meu-Primeiro-Documento.json",
+      "/views/---Tarefa-2--Conversar-com-IA.json",
+      "/views/---Escola-de-Campanha---NO-CODE.json",
+      "/views/---Tarefa-3--Preencher-Formul-rio.json",
+      "/views/---Tarefa-4--Proposta-com-IA.json",
+      "/views/---Tarefa-5--Adicionar-Foto.json",
+      "/views/---Tarefa-6--Lista-de-Promessas.json",
+      "/views/---Tarefa-7--Pedir-Ajuda---Equipe.json",
+      "/views/---Tarefa-8--Ver-Dashboard.json"
+    ],
+    "workflows": [
+      "/workflows/onboarding-aluno.json"
+    ],
+    "documents": [
+      "/documents/---M-dulo-1---Fundamentos-de-Tecnologia.json",
+      "/documents/---M-dulo-3---Deco-chat--Construindo-Apps-de-IA.json",
+      "/documents/---M-dulo-2---GitHub-para-Iniciantes.json",
+      "/documents/---M-dulo-4---Intelig-ncia-Artificial-na-Pr-tica.json",
+      "/documents/---Curso-Completo---Bem-vindo.json",
+      "/documents/---Guia-de-Exerc-cios-Pr-ticos.json",
+      "/documents/----Especifica--es-do-Sistema---Agents--Workflows-e-Views.json",
+      "/documents/Progresso---Luana-Dorea.json",
+      "/documents/Progresso---Daniel-Requiao.json",
+      "/documents/Tarefa-1---Card-de-Perfil-do-Candidato.json",
+      "/documents/Tarefa-2---Adicionar-Bot-o-de-Editar.json",
+      "/documents/Tarefa-3---Lista-de-Notifica--es.json",
+      "/documents/--Tarefa-1---Meu-Primeiro-Documento.json",
+      "/documents/Tarefa-4---Formul-rio-de-Solicita--o-Simples.json",
+      "/documents/--Tarefa-3---Preencher-Formul-rio.json",
+      "/documents/--Tarefa-2---Conversar-com-IA.json",
+      "/documents/--Tarefa-4---Proposta-com-IA.json",
+      "/documents/--Tarefa-5---Adicionar-Foto.json",
+      "/documents/--Tarefa-6---Lista-de-Promessas.json",
+      "/documents/--Tarefa-8---Ver-Dashboard.json",
+      "/documents/--Tarefa-7---Pedir-Ajuda---Equipe.json"
+    ],
+    "database": [
+      "/database/alunos.json",
+      "/database/progresso_aulas.json",
+      "/database/conquistas.json",
+      "/database/conquistas_alunos.json"
+    ]
+  },
+  "dependencies": {
+    "mcps": []
+  },
+  "createdAt": "2025-11-13T17:55:49.335Z"
+}
